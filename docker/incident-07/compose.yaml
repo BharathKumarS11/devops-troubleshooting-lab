@@ -1,0 +1,12 @@
+services:
+  cache:
+    image: redis:7-alpine
+    container_name: incident07-redis
+
+  payment-api:
+    build: ./app
+    container_name: incident07-api
+    ports:
+      - "18085:5000"
+    depends_on:
+      - cache

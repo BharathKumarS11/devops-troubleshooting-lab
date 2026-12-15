@@ -1,0 +1,7 @@
+services:
+  catalog:
+    build: ./app
+    container_name: incident02-catalog
+    restart: unless-stopped
+    ports:
+      - "18081:5000"

@@ -1,0 +1,8 @@
+services:
+  order-service:
+    build: ./app
+    container_name: incident04-order
+    ports:
+      - "18082:5000"
+    environment:
+      SERVICE_REGION: "ap-south-1"

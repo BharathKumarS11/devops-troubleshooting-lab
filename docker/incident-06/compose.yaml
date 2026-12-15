@@ -1,0 +1,17 @@
+services:
+  database:
+    image: postgres:17-alpine
+    container_name: incident06-db
+    environment:
+      POSTGRES_USER: orders
+      POSTGRES_PASSWORD: labpassword
+      POSTGRES_DB: ordersdb
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["sleep 10; exec docker-entrypoint.sh postgres"]
+
+  order-api:
+    build: ./app
+    container_name: incident06-api
+    ports:
+      - "18084:5000"
+   

@@ -1,0 +1,5 @@
+services:
+  inventory:
+    build: ./app
+    container_name: incident03-inventory
+    restart: unless-stopped

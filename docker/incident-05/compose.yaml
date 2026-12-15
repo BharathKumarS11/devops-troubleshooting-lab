@@ -1,0 +1,7 @@
+services:
+  customer-profile:
+    build: ./app
+    container_name: incident05-profile
+    restart: unless-stopped
+    ports:
+      - "18083:5000"
