@@ -4,7 +4,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 print("Starting Payment API...", flush=True)
 print("Connecting to Redis...", flush=True)
 
-connection = socket.create_connection(("redis", 6379), timeout=5)
+connection = socket.create_connection(("cache", 6379), timeout=5)
 connection.close()
 
 print("Redis connection successful!", flush=True)
